@@ -1,54 +1,67 @@
 # 🐍 Snake Game - Java
 
-A simple Snake Game developed using **Java Swing**.
-
-The player controls the snake, eats food to increase the score and length, and avoids colliding with its own body.
+A classic Snake Game developed using Java Swing and AWT.
 
 ## 🎮 Features
 
-- Snake movement using Arrow Keys
-- Food generation at random positions
-- Score system
-- Snake length increases after eating food
-- Game Over on self-collision
-- Pause and Resume option
-- Restart game option
-
-## 🕹️ Controls
-
-| Key | Action |
-|---|---|
-| ↑ | Move Up |
-| ↓ | Move Down |
-| ← | Move Left |
-| → | Move Right |
-| Space | Pause / Resume |
-| Enter | Restart Game |
+- Easy, Medium and Hard difficulty levels
+- Score tracking
+- Permanent High Score
+- Pause and Resume (SPACE)
+- Restart Game (ENTER)
+- Food eating sound effect
+- Game Over sound effect
+- Random food generation
+- Self collision detection
+- Smooth keyboard controls
 
 ## 🛠️ Technologies Used
 
 - Java
 - Java Swing
 - AWT
-- IntelliJ IDEA
+- OOP Concepts
 
-## 📂 Project Structure
+## 🎮 Controls
 
-- `Main.java` - Starts the game window
-- `Gameplay.java` - Contains game logic, movement, score and collision handling
-- Image files - Snake, food and game graphics
+| Key | Action |
+|-----|--------|
+| ↑ ↓ ← → | Move Snake |
+| 1 | Easy Mode |
+| 2 | Medium Mode |
+| 3 | Hard Mode |
+| SPACE | Pause / Resume |
+| ENTER | Restart Game |
+
+## 📸 Game Preview
+
+![Snake Game](screenshots/snake-game-screenshot.png)
 
 ## 🚀 How to Run
 
-1. Clone or download this repository.
-2. Open the project in IntelliJ IDEA.
-3. Make sure Java/JDK is installed.
-4. Run `Main.java`.
-5. Use the arrow keys to play.
+1. Clone the repository
+2. Open the project in IntelliJ IDEA
+3. Run `Main.java`
+
+## 📂 Project Structure
+
+```
+Snake-Game-Java
+│
+├── src
+│   ├── Main.java
+│   ├── Gameplay.java
+│   ├── enemy.png
+│   ├── snakeimage.png
+│   ├── eat.wav
+│   └── gameover.wav
+│
+├── screenshots
+│   └── snake-game-screenshot.png
+│
+└── README.md
+```
 
 ## 👨‍💻 Author
 
 **Aditya Kumar Raushan**
-
-B.Tech Computer Science & Engineering  
-Galgotias University
