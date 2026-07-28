@@ -35,7 +35,7 @@ A classic Snake Game developed using Java Swing and AWT.
 
 ## 📸 Game Preview
 
-![Snake Game](screenshots/snake-game-screenshot.png)
+![Snake Game](snake-game-screenshot.png)
 
 ## 🚀 How to Run
 
